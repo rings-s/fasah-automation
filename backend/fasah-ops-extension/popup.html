@@ -1,0 +1,356 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <style>
+    /* 
+      Fasah Ops - Premium Extension Theme 
+      Mimicking Tailwind + Custom Design System
+      (Compact Version)
+    */
+    :root {
+      --primary-500: #8b5cf6;
+      --primary-600: #7c3aed;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --white: #ffffff;
+      --white-10: rgba(255, 255, 255, 0.1);
+      --white-20: rgba(255, 255, 255, 0.2);
+      --white-60: rgba(255, 255, 255, 0.6);
+      --glass-border: rgba(255, 255, 255, 0.15);
+      --glass-shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      width: 360px;
+      margin: 0;
+      padding: 0;
+      background-color: var(--slate-900);
+      background-image:
+        radial-gradient(circle at 15% 50%, rgba(139, 92, 246, 0.15), transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.15), transparent 40%);
+      color: var(--slate-100);
+      min-height: auto;
+    }
+
+    /* Layout & containers */
+    .container {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+
+    .logo-box {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, var(--primary-500), #4f46e5);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+    }
+
+    .logo-icon {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: white;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--white);
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 11px;
+      color: var(--slate-400);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Inputs */
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--slate-400);
+      margin-left: 2px;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px 12px;
+      font-size: 13px;
+      border-radius: 8px;
+      border: 1px solid var(--glass-border);
+      background: var(--white-10);
+      color: var(--white);
+      outline: none;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    input:focus {
+      background: var(--white-20);
+      border-color: var(--primary-500);
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+    }
+
+    input::placeholder {
+      color: var(--slate-500);
+    }
+
+    .checkbox-row {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .checkbox-row label {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate-300);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 14px;
+      height: 14px;
+      margin: 0;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    button {
+      flex: 1;
+      padding: 8px;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, var(--primary-600), #4f46e5);
+      color: white;
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4);
+      filter: brightness(1.1);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-secondary {
+      background: var(--white-10);
+      color: var(--slate-300);
+      border: 1px solid var(--glass-border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--white-20);
+      color: white;
+    }
+
+    .btn-stop {
+      background: rgba(220, 38, 38, 0.2);
+      color: #fca5a5;
+      border: 1px solid rgba(220, 38, 38, 0.3);
+    }
+
+    .btn-stop:hover {
+      background: rgba(220, 38, 38, 0.3);
+      color: white;
+      border-color: rgba(220, 38, 38, 0.5);
+    }
+
+    /* Divider */
+    hr {
+      border: none;
+      height: 1px;
+      background: var(--glass-border);
+      margin: 2px 0;
+    }
+
+    /* Console Output */
+    pre {
+      background: #00000060;
+      border: 1px solid var(--glass-border);
+      border-radius: 8px;
+      padding: 8px;
+      font-family: 'Menlo', 'Monaco', monospace;
+      font-size: 10px;
+      color: #a5b4fc;
+      overflow-y: auto;
+      height: 80px;
+      white-space: pre-wrap;
+      margin: 0;
+    }
+
+    .instructions {
+      font-size: 10px;
+      color: var(--slate-500);
+      background: rgba(15, 23, 42, 0.4);
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px dashed var(--slate-700);
+      line-height: 1.4;
+    }
+
+    .footer {
+      font-size: 10px;
+      color: var(--slate-500);
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--slate-700);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-box">
+        <svg class="logo-icon" viewBox="0 0 24 24">
+          <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+        </svg>
+      </div>
+      <div>
+        <h1>__MSG_extensionName__</h1>
+        <p class="subtitle" data-i18n="popupTitle">Fasah Automation</p>
+      </div>
+    </header>
+
+    <div class="form-group">
+      <label data-i18n="labelBaseUrl">Base URL</label>
+      <input id="baseUrl" dir="ltr" placeholder="http://127.0.0.1:8000" data-i18n-placeholder="placeholderBaseUrl" />
+    </div>
+
+    <div class="form-group">
+      <label data-i18n="labelApiKey">API Key</label>
+      <input type="password" id="apiKey" dir="ltr" placeholder="Paste your API key"
+        data-i18n-placeholder="placeholderApiKey" />
+    </div>
+
+    <div class="form-group">
+      <label data-i18n="labelRateLimit">Rate Limit (ms)</label>
+      <input type="number" id="rateMs" dir="ltr" placeholder="1200" data-i18n-placeholder="placeholderRateLimit" />
+    </div>
+
+    <div class="form-group checkbox-row">
+      <label>
+        <input type="checkbox" id="continuous" />
+        <span data-i18n="labelContinuous">Continuous mode (keep polling)</span>
+      </label>
+    </div>
+
+    <div class="btn-row">
+      <button id="save" class="btn-primary" data-i18n="buttonSave">
+        <span>Save Config</span>
+      </button>
+      <button id="ping" class="btn-secondary" data-i18n="buttonPing">
+        <span>Ping</span>
+      </button>
+    </div>
+
+    <hr />
+
+    <div class="btn-row">
+      <button id="run" class="btn-primary" data-i18n="buttonRun">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+          </path>
+        </svg>
+        Run Queue
+      </button>
+      <button id="stop" class="btn-stop" data-i18n="buttonStop">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+          </path>
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"></path>
+        </svg>
+        Stop
+      </button>
+    </div>
+
+    <div class="instructions" data-i18n-html="instructionsHtml">
+      1. Login to Fasah manually<br />
+      2. Keep this tab open<br />
+      3. Click 'Run Queue' above
+    </div>
+
+    <pre id="out">Ready...</pre>
+    <div class="footer" data-i18n="footerDevelopedBy">Developed by Ahmed Bashir Ali</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

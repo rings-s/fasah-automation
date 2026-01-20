@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "version": "0.3.0",
+  "default_locale": "en",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "https://oga.fasah.sa/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_title": "__MSG_extensionName__",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://oga.fasah.sa/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

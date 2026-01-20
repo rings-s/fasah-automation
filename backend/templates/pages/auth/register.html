@@ -1,0 +1,30 @@
+{% extends "layouts/app.html" %}
+{% load i18n %}
+{% block title %}{% trans "Register" %}{% endblock %}
+
+{% block content %}
+<h1 class="text-2xl font-display font-bold text-slate-800 dark:text-white">{% trans "Create Account" %}</h1>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">{% trans "Enter your details to get started." %}</p>
+
+<form method="post" class="mt-8 space-y-5">
+  {% csrf_token %}
+  {% include "partials/form_field.html" with field=form.email %}
+  {% include "partials/form_field.html" with field=form.password1 %}
+  {% include "partials/form_field.html" with field=form.password2 %}
+
+  {% if form.non_field_errors %}
+  <div class="text-sm text-red-600 bg-red-50 dark:bg-red-900/20 px-4 py-2 rounded-xl">{{ form.non_field_errors|striptags
+    }}</div>
+  {% endif %}
+
+  <button class="btn-primary w-full py-3 rounded-xl font-bold text-base">
+    {% trans "Create Account" %}
+  </button>
+</form>
+
+<div class="mt-6 text-center text-sm text-slate-600 dark:text-slate-400">
+  {% trans "Already have an account?" %}
+  <a class="font-semibold text-accent-600 hover:text-accent-700 dark:text-accent-400 hover:underline"
+    href="{% url 'login' %}">{% trans "Sign In" %}</a>
+</div>
+{% endblock %}

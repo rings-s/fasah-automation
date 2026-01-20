@@ -1,0 +1,123 @@
+{% extends "layouts/app.html" %}
+{% load i18n %}
+{% block title %}{% trans "Trucks" %}{% endblock %}
+
+{% block content %}
+{% get_current_language as LANGUAGE_CODE %}
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+  <div>
+    <h1 class="text-3xl font-display font-bold text-slate-900 dark:text-white">{% trans "Trucks" %}</h1>
+    <p class="text-slate-500 dark:text-slate-400 mt-2 text-lg">
+      {% trans "Manage fleet vehicles and plate information." %}
+    </p>
+  </div>
+  <a href="{% url 'truck_create' %}"
+    class="btn-primary px-6 py-2.5 rounded-xl font-semibold shadow-lg shadow-accent-500/20">
+    + {% trans "Add Truck" %}
+  </a>
+</div>
+
+<!-- Search Bar -->
+<div class="glass-card p-2 rounded-xl mb-6">
+  <form method="get" class="flex gap-2">
+    <div class="relative flex-1 group">
+      <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+        <svg class="w-5 h-5 text-slate-400 group-focus-within:text-accent-500 transition-colors" fill="none"
+          stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+        </svg>
+      </div>
+      <input name="q" value="{{ q }}" placeholder="{% trans 'Search plate, chassis, or owner...' %}"
+        class="glass-input w-full pl-10 pr-3 py-2.5">
+    </div>
+    <button
+      class="px-6 py-2.5 rounded-lg font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+      {% trans "Search" %}
+    </button>
+  </form>
+</div>
+
+<!-- Trucks Grid -->
+{% if trucks %}
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+  {% for t in trucks %}
+  <div
+    class="glass-card p-5 rounded-2xl group hover:-translate-y-1 transition-transform duration-300 flex flex-col justify-between">
+    <div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-12 h-12 rounded-2xl bg-indigo-50 dark:bg-indigo-900/30 flex items-center justify-center text-indigo-600 dark:text-indigo-400 shadow-inner">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0">
+              </path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-slate-800 dark:text-white">
+              {% trans "Plate number" %}: {{ t.plate_symbol }} {{ t.plate_number }}
+            </h3>
+            <div class="text-xs text-slate-500">{{ t.plate_city|default:_("Unknown City") }}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-2 mb-4">
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">{% trans "Chassis" %}</span>
+          <span class="font-mono text-slate-700 dark:text-slate-300 font-medium">
+            {{ t.chassis_number|default:_("Not set") }}
+          </span>
+        </div>
+        <div class="flex justify-between text-sm">
+          <span class="text-slate-500">{% trans "Owner" %}</span>
+          <span class="text-slate-700 dark:text-slate-300 font-medium truncate max-w-[150px]">
+            {{ t.owner_name|default:_("Not set") }}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pt-4 border-t border-slate-100 dark:border-slate-800/50 flex items-center justify-between gap-2">
+      <a href="{% url 'truck_edit' t.id %}"
+        class="flex-1 py-2 rounded-xl text-center text-sm font-semibold bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+        {% trans "Edit" %}
+      </a>
+      <form method="post" action="{% url 'truck_delete' t.id %}"
+        onsubmit="return confirm('{% trans 'Are you sure?' %}');">
+        {% csrf_token %}
+        <button class="p-2 rounded-xl text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16">
+            </path>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="glass-card rounded-2xl p-10 flex flex-col items-center justify-center text-center">
+  <div class="w-20 h-20 rounded-2xl bg-slate-50 dark:bg-slate-800/50 flex items-center justify-center mb-6">
+    <svg class="w-10 h-10 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0">
+      </path>
+    </svg>
+  </div>
+  <h3 class="text-lg font-bold text-slate-800 dark:text-white">{% trans "No trucks found" %}</h3>
+  <p class="text-slate-500 mb-6 max-w-sm">{% trans "Add your first truck to start managing your fleet." %}</p>
+  <a href="{% url 'truck_create' %}" class="btn-primary px-6 py-3 rounded-xl font-semibold">
+    {% trans "Add First Truck" %}
+  </a>
+</div>
+{% endif %}
+{% endblock %}

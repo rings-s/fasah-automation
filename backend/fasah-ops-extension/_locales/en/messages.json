@@ -1,0 +1,94 @@
+{
+  "extensionName": {
+    "message": "Fasah Ops Runner"
+  },
+  "popupTitle": {
+    "message": "Fasah Ops Runner"
+  },
+  "labelBaseUrl": {
+    "message": "Base URL"
+  },
+  "placeholderBaseUrl": {
+    "message": "http://127.0.0.1:8000"
+  },
+  "labelApiKey": {
+    "message": "Extension API Key (from Settings \u2192 API Key)"
+  },
+  "placeholderApiKey": {
+    "message": "Paste your API key"
+  },
+  "labelRateLimit": {
+    "message": "Rate Limit (ms)"
+  },
+  "placeholderRateLimit": {
+    "message": "1200"
+  },
+  "labelContinuous": {
+    "message": "Continuous mode (keep polling)"
+  },
+  "buttonSave": {
+    "message": "Save"
+  },
+  "buttonPing": {
+    "message": "Ping"
+  },
+  "buttonRun": {
+    "message": "Run Queue"
+  },
+  "buttonStop": {
+    "message": "Stop"
+  },
+  "instructionsHtml": {
+    "message": "1) Open Fasah and login manually.<br/>2) Keep Fasah tab open.<br/>3) Click Run Queue."
+  },
+  "errorMissingSettings": {
+    "message": "Missing baseUrl or apiKey (save settings first)"
+  },
+  "errorOpenFasahTab": {
+    "message": "Open Fasah in a tab first (https://oga.fasah.sa/...)"
+  },
+  "errorRunnerNotLoaded": {
+    "message": "Runner not loaded. Refresh Fasah tab."
+  },
+  "errorNoResult": {
+    "message": "No result from content script"
+  },
+  "messageNoPending": {
+    "message": "No pending appointments"
+  },
+  "errorScripting": {
+    "message": "Scripting error: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnknownFailure": {
+    "message": "Unknown failure"
+  },
+  "statusRunning": {
+    "message": "running"
+  },
+  "statusDone": {
+    "message": "done"
+  },
+  "statusIdle": {
+    "message": "idle"
+  },
+  "statusProcessing": {
+    "message": "processing"
+  },
+  "statusSent": {
+    "message": "sent"
+  },
+  "statusFailed": {
+    "message": "failed"
+  },
+  "statusStopped": {
+    "message": "stopped"
+  },
+  "footerDevelopedBy": {
+    "message": "Developed by Ahmed Bashir Ali"
+  }
+}

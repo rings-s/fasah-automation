@@ -1,0 +1,490 @@
+# FASAH Automation Arabic Translations
+# Copyright (C) 2026
+# This file is distributed under the same license as the FASAH package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: FASAH Automation 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-14 12:00+0300\n"
+"PO-Revision-Date: 2026-01-14 12:00+0300\n"
+"Last-Translator: Developers\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+# ====================
+# Auth Layout & Pages
+# ====================
+
+msgid "Fasah Ops"
+msgstr "فسح أوبس"
+
+msgid "Secure Authentication"
+msgstr "مصادقة آمنة"
+
+msgid "Auth"
+msgstr "المصادقة"
+
+msgid "Powered by FASAH Automation"
+msgstr "مدعوم من فسح للأتمتة"
+
+msgid "Welcome Back"
+msgstr "مرحباً بعودتك"
+
+msgid "Sign in to your account to continue."
+msgstr "سجّل الدخول إلى حسابك للمتابعة."
+
+msgid "Sign In"
+msgstr "تسجيل الدخول"
+
+msgid "Don't have an account?"
+msgstr "ليس لديك حساب؟"
+
+msgid "Create one"
+msgstr "إنشاء حساب"
+
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+msgid "Create Account"
+msgstr "إنشاء حساب"
+
+msgid "Enter your details to get started."
+msgstr "أدخل بياناتك للبدء."
+
+msgid "Already have an account?"
+msgstr "لديك حساب بالفعل؟"
+
+msgid "Register"
+msgstr "تسجيل"
+
+# ====================
+# App Layout / Sidebar
+# ====================
+
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Trucks"
+msgstr "الشاحنات"
+
+msgid "Drivers"
+msgstr "السائقين"
+
+msgid "Appointments"
+msgstr "المواعيد"
+
+msgid "New Appointment"
+msgstr "موعد جديد"
+
+msgid "Automation"
+msgstr "الأتمتة"
+
+msgid "System Status"
+msgstr "حالة النظام"
+
+msgid "Execution Window"
+msgstr "نافذة التنفيذ"
+
+msgid "API Key"
+msgstr "مفتاح API"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+# ====================
+# Dashboard
+# ====================
+
+msgid "Your automation command center."
+msgstr "مركز التحكم بالأتمتة الخاص بك."
+
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+msgid "Processing"
+msgstr "قيد المعالجة"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Successfully sent to FASAH"
+msgstr "تم الإرسال إلى فسح بنجاح"
+
+msgid "Action required"
+msgstr "يتطلب إجراء"
+
+msgid "No issues found"
+msgstr "لا توجد مشاكل"
+
+msgid "Live Queue"
+msgstr "قائمة الانتظار المباشرة"
+
+msgid "Next up for automation"
+msgstr "التالي للأتمتة"
+
+msgid "%(pending_count)s Waiting"
+msgstr "بانتظار %(pending_count)s"
+
+msgid "Processing Now"
+msgstr "قيد المعالجة الآن"
+
+msgid "Started"
+msgstr "بدأ"
+
+msgid "View"
+msgstr "عرض"
+
+msgid "View all"
+msgstr "عرض الكل"
+
+msgid "pending appointments"
+msgstr "مواعيد قيد الانتظار"
+
+msgid "Queue is empty"
+msgstr "قائمة الانتظار فارغة"
+
+msgid "There are no pending appointments waiting to be processed."
+msgstr "لا توجد مواعيد قيد الانتظار للمعالجة."
+
+msgid "Add Appointment"
+msgstr "إضافة موعد"
+
+msgid "Failed Queue"
+msgstr "قائمة الفشل"
+
+msgid "Retry failed appointments quickly"
+msgstr "أعد محاولة المواعيد الفاشلة بسرعة"
+
+msgid "Retry All"
+msgstr "إعادة المحاولة للكل"
+
+msgid "No error details"
+msgstr "لا توجد تفاصيل للخطأ"
+
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+msgid "View all failed"
+msgstr "عرض كل الفاشلة"
+
+msgid "No Declaration"
+msgstr "بدون بيان"
+
+msgid "Unknown Driver"
+msgstr "سائق غير معروف"
+
+# ====================
+# Trucks
+# ====================
+
+msgid "Manage fleet vehicles and plate information."
+msgstr "إدارة مركبات الأسطول ومعلومات اللوحات."
+
+msgid "Add Truck"
+msgstr "إضافة شاحنة"
+
+msgid "Search plate, chassis, or owner..."
+msgstr "بحث عن اللوحة، الهيكل، أو المالك..."
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Chassis"
+msgstr "الهيكل"
+
+msgid "Owner"
+msgstr "المالك"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Are you sure?"
+msgstr "هل أنت متأكد؟"
+
+msgid "No trucks found"
+msgstr "لم يتم العثور على شاحنات"
+
+msgid "Add your first truck to start managing your fleet."
+msgstr "أضف أول شاحنة لبدء إدارة أسطولك."
+
+msgid "Add First Truck"
+msgstr "إضافة أول شاحنة"
+
+msgid "Plate & Owner"
+msgstr "اللوحة والمالك"
+
+msgid "Vehicle Details"
+msgstr "تفاصيل المركبة"
+
+msgid "Next Step"
+msgstr "الخطوة التالية"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Save Truck"
+msgstr "حفظ الشاحنة"
+
+msgid "Unknown City"
+msgstr "مدينة غير معروفة"
+
+msgid "Enter truck information for FASAH appointments"
+msgstr "أدخل معلومات الشاحنة لمواعيد فسح"
+
+# ====================
+# Drivers
+# ====================
+
+msgid "Manage authorized drivers and documents."
+msgstr "إدارة السائقين المعتمدين والوثائق."
+
+msgid "Add Driver"
+msgstr "إضافة سائق"
+
+msgid "Search name, license, or mobile..."
+msgstr "بحث بالاسم، الرخصة، أو الجوال..."
+
+msgid "No License"
+msgstr "بدون رخصة"
+
+msgid "No Mobile"
+msgstr "بدون جوال"
+
+msgid "Expires"
+msgstr "ينتهي"
+
+msgid "No drivers found"
+msgstr "لم يتم العثور على سائقين"
+
+msgid "Add details for your authorized drivers."
+msgstr "أضف بيانات السائقين المعتمدين."
+
+msgid "Add First Driver"
+msgstr "إضافة أول سائق"
+
+msgid "Enter driver information for FASAH appointments"
+msgstr "أدخل معلومات السائق لمواعيد فسح"
+
+msgid "Identity"
+msgstr "الهوية"
+
+msgid "Contact & License"
+msgstr "التواصل والرخصة"
+
+msgid "Save Driver"
+msgstr "حفظ السائق"
+
+# ====================
+# Appointments
+# ====================
+
+msgid "History and status of automation jobs."
+msgstr "سجل وحالة مهام الأتمتة."
+
+msgid "New"
+msgstr "جديد"
+
+msgid "Search declaration, reference..."
+msgstr "بحث عن البيان، المرجع..."
+
+msgid "All Statuses"
+msgstr "جميع الحالات"
+
+msgid "Task ID"
+msgstr "رقم المهمة"
+
+msgid "Truck & Driver"
+msgstr "الشاحنة والسائق"
+
+msgid "Declaration"
+msgstr "البيان"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Timing"
+msgstr "التوقيت"
+
+msgid "Not set"
+msgstr "غير محدد"
+
+msgid "No appointments found"
+msgstr "لم يتم العثور على مواعيد"
+
+msgid "Try adjusting your filters or create a new appointment."
+msgstr "حاول تعديل الفلاتر أو أنشئ موعداً جديداً."
+
+msgid "Create First Appointment"
+msgstr "إنشاء أول موعد"
+
+msgid "Clear Filters"
+msgstr "مسح الفلاتر"
+
+msgid "Create a new appointment to queue for FASAH automation"
+msgstr "إنشاء موعد جديد للانضمام إلى قائمة الأتمتة في فسح"
+
+msgid "Port & Declaration"
+msgstr "الميناء والبيان"
+
+msgid "Quick Actions"
+msgstr "إجراءات سريعة"
+
+msgid "New Truck"
+msgstr "شاحنة جديدة"
+
+msgid "New Driver"
+msgstr "سائق جديد"
+
+msgid "Add to Queue"
+msgstr "إضافة للقائمة"
+
+# ====================
+# Settings / API Key
+# ====================
+
+msgid "Extension API Key"
+msgstr "مفتاح API للإضافة"
+
+msgid "This key is used by your Chrome extension to pull pending appointments and report results."
+msgstr "يستخدم هذا المفتاح بواسطة إضافة Chrome لسحب المواعيد المعلقة وإرسال النتائج."
+
+msgid "Current key (masked)"
+msgstr "المفتاح الحالي (مخفي)"
+
+msgid "Rotate if you think it leaked. You must update the extension with the new key."
+msgstr "قم بتغييره إذا كنت تعتقد أنه تسرب. يجب تحديث الإضافة بالمفتاح الجديد."
+
+msgid "No key yet"
+msgstr "لا يوجد مفتاح بعد"
+
+msgid "Rotate Key"
+msgstr "تغيير المفتاح"
+
+msgid "Generate Key"
+msgstr "إنشاء مفتاح"
+
+msgid "New API Key"
+msgstr "مفتاح API جديد"
+
+msgid "Copy it now. It will not be shown again."
+msgstr "انسخه الآن. لن يظهر مرة أخرى."
+
+msgid "IMPORTANT: store this key securely."
+msgstr "هام: احفظ هذا المفتاح بشكل آمن."
+
+# ====================
+# Forms / Fields
+# ====================
+
+msgid "Owner name"
+msgstr "اسم المالك"
+
+msgid "Plate symbol"
+msgstr "رمز اللوحة"
+
+msgid "Plate number"
+msgstr "رقم اللوحة"
+
+msgid "Plate city"
+msgstr "مدينة اللوحة"
+
+msgid "Plate color"
+msgstr "لون اللوحة"
+
+msgid "Serial number"
+msgstr "الرقم التسلسلي"
+
+msgid "Chassis number"
+msgstr "رقم الهيكل"
+
+msgid "Cabin number"
+msgstr "رقم المقصورة"
+
+msgid "RFID number"
+msgstr "رقم RFID"
+
+msgid "Vehicle model"
+msgstr "طراز المركبة"
+
+msgid "Manufacture year"
+msgstr "سنة الصنع"
+
+msgid "Name (Arabic)"
+msgstr "الاسم (عربي)"
+
+msgid "Name (English)"
+msgstr "الاسم (إنجليزي)"
+
+msgid "License number"
+msgstr "رقم الرخصة"
+
+msgid "Passport number"
+msgstr "رقم الجواز"
+
+msgid "Mobile"
+msgstr "رقم الجوال"
+
+msgid "License expiry"
+msgstr "انتهاء الرخصة"
+
+msgid "Truck"
+msgstr "الشاحنة"
+
+msgid "Driver"
+msgstr "السائق"
+
+msgid "Purpose"
+msgstr "الغرض"
+
+msgid "Transit type"
+msgstr "نوع العبور"
+
+msgid "Arrival port"
+msgstr "ميناء الوصول"
+
+msgid "Declaration number"
+msgstr "رقم البيان"
+
+msgid "Carrier name"
+msgstr "اسم الناقل"
+
+msgid "Shipment name"
+msgstr "اسم الشحنة"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Item code"
+msgstr "رمز الصنف"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Confirm password"
+msgstr "تأكيد كلمة المرور"
+
+msgid "Passwords do not match"
+msgstr "كلمتا المرور غير متطابقتين"
+
+msgid "Please enter a correct %(username)s and password. Note that both fields may be case-sensitive."
+msgstr "يرجى إدخال %(username)s وكلمة مرور صحيحة. يرجى ملاحظة أن كليهما حساس لحالة الأحرف."
+
+msgid "This account is inactive."
+msgstr "هذا الحساب غير نشط."

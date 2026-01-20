@@ -1,0 +1,24 @@
+templates/
+  layouts/
+    app.html
+    auth.html
+  partials/
+    form_field.html
+  pages/
+    dashboard.html
+    auth/
+      login.html
+      register.html
+    settings/
+      api_key.html
+      api_key_revealed.html
+    trucks/
+      list.html
+      form.html
+    drivers/
+      list.html
+      form.html
+    appointments/
+      form.html
+static/
+  app.css

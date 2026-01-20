@@ -1,0 +1,94 @@
+{
+  "extensionName": {
+    "message": "\u0645\u0634\u063a\u0644 \u0641\u0633\u062d \u0623\u0648\u0628\u0633"
+  },
+  "popupTitle": {
+    "message": "\u0645\u0634\u063a\u0644 \u0641\u0633\u062d \u0623\u0648\u0628\u0633"
+  },
+  "labelBaseUrl": {
+    "message": "\u0627\u0644\u0631\u0627\u0628\u0637 \u0627\u0644\u0623\u0633\u0627\u0633\u064a"
+  },
+  "placeholderBaseUrl": {
+    "message": "http://127.0.0.1:8000"
+  },
+  "labelApiKey": {
+    "message": "\u0645\u0641\u062a\u0627\u062d API \u0644\u0644\u0625\u0636\u0627\u0641\u0629 (\u0645\u0646 \u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u2192 \u0645\u0641\u062a\u0627\u062d API)"
+  },
+  "placeholderApiKey": {
+    "message": "\u0627\u0644\u0635\u0642 \u0645\u0641\u062a\u0627\u062d API \u0647\u0646\u0627"
+  },
+  "labelRateLimit": {
+    "message": "\u0627\u0644\u062d\u062f \u0627\u0644\u0632\u0645\u0646\u064a (\u0645\u0644\u0644\u064a \u062b\u0627\u0646\u064a\u0629)"
+  },
+  "placeholderRateLimit": {
+    "message": "1200"
+  },
+  "labelContinuous": {
+    "message": "\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0627\u0644\u062a\u0634\u063a\u064a\u0644 (\u0627\u0644\u0628\u062d\u062b \u0627\u0644\u062f\u0648\u0631\u064a)"
+  },
+  "buttonSave": {
+    "message": "\u062d\u0641\u0638"
+  },
+  "buttonPing": {
+    "message": "\u0627\u062e\u062a\u0628\u0627\u0631"
+  },
+  "buttonRun": {
+    "message": "\u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0642\u0627\u0626\u0645\u0629"
+  },
+  "buttonStop": {
+    "message": "\u0625\u064a\u0642\u0627\u0641"
+  },
+  "instructionsHtml": {
+    "message": "1) \u0627\u0641\u062a\u062d \u0641\u0633\u062d \u0648\u0633\u062c\u0651\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u064a\u062f\u0648\u064a\u064b\u0627.<br/>2) \u0627\u062a\u0631\u0643 \u062a\u0628\u0648\u064a\u0628 \u0641\u0633\u062d \u0645\u0641\u062a\u0648\u062d\u064b\u0627.<br/>3) \u0627\u0636\u063a\u0637 \u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0642\u0627\u0626\u0645\u0629."
+  },
+  "errorMissingSettings": {
+    "message": "\u0645\u0641\u0642\u0648\u062f baseUrl \u0623\u0648 apiKey (\u0627\u062d\u0641\u0638 \u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0623\u0648\u0644\u0627\u064b)"
+  },
+  "errorOpenFasahTab": {
+    "message": "\u0627\u0641\u062a\u062d \u0641\u0633\u062d \u0641\u064a \u062a\u0628\u0648\u064a\u0628 \u0623\u0648\u0644\u0627\u064b (https://oga.fasah.sa/...)"
+  },
+  "errorRunnerNotLoaded": {
+    "message": "\u0644\u0645 \u064a\u062a\u0645 \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0645\u0634\u063a\u0644. \u062d\u062f\u0651\u062b \u062a\u0628\u0648\u064a\u0628 \u0641\u0633\u062d."
+  },
+  "errorNoResult": {
+    "message": "\u0644\u0627 \u062a\u0648\u062c\u062f \u0646\u062a\u064a\u062c\u0629 \u0645\u0646 \u0633\u0643\u0631\u0628\u062a \u0627\u0644\u0645\u062d\u062a\u0648\u0649"
+  },
+  "messageNoPending": {
+    "message": "\u0644\u0627 \u062a\u0648\u062c\u062f \u0645\u0648\u0627\u0639\u064a\u062f \u0645\u0639\u0644\u0651\u0642\u0629"
+  },
+  "errorScripting": {
+    "message": "\u062e\u0637\u0623 \u0641\u064a \u0627\u0644\u0633\u0643\u0631\u0628\u062a: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnknownFailure": {
+    "message": "\u0641\u0634\u0644 \u063a\u064a\u0631 \u0645\u0639\u0631\u0648\u0641"
+  },
+  "statusRunning": {
+    "message": "\u0642\u064a\u062f \u0627\u0644\u062a\u0634\u063a\u064a\u0644"
+  },
+  "statusDone": {
+    "message": "\u0645\u0643\u062a\u0645\u0644"
+  },
+  "statusIdle": {
+    "message": "\u0628\u0627\u0646\u062a\u0638\u0627\u0631"
+  },
+  "statusProcessing": {
+    "message": "\u0642\u064a\u062f \u0627\u0644\u0645\u0639\u0627\u0644\u062c\u0629"
+  },
+  "statusSent": {
+    "message": "\u062a\u0645 \u0627\u0644\u0625\u0631\u0633\u0627\u0644"
+  },
+  "statusFailed": {
+    "message": "\u0641\u0634\u0644"
+  },
+  "statusStopped": {
+    "message": "\u0645\u062a\u0648\u0642\u0641"
+  },
+  "footerDevelopedBy": {
+    "message": "\u062a\u0637\u0648\u064a\u0631: \u0623\u062d\u0645\u062f \u0628\u0634\u064a\u0631 \u0639\u0644\u064a"
+  }
+}
